@@ -439,3 +439,33 @@ a {
 .copyright a {
     color: #f38181;
 }
+
+/* ---------- Hover ---------- */
+.map-link,
+.footer-social a,
+.footer-post-title,
+.instagram-more,
+.instagram-list img,
+.subscribe-button,
+.copyright a {
+    transition: opacity 0.2s, color 0.2s, background-color 0.2s;
+}
+
+.map-link:hover,
+.footer-social a:hover,
+.instagram-list img:hover {
+    opacity: 0.7;
+}
+
+.footer-post-title:hover,
+.instagram-more:hover {
+    color: #f38181;
+}
+
+.subscribe-button:hover {
+    background-color: #7fd1c2;
+}
+
+.copyright a:hover {
+    text-decoration: underline;
+}
