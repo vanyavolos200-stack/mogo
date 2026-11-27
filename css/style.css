@@ -121,3 +121,93 @@ a {
 .client-text {
     margin-top: 20px;
 }
+
+/* ---------- Latest blog ---------- */
+.blog {
+    height: 770px;
+    padding-top: 108px;
+}
+
+.blog-list {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 47px;
+}
+
+.post {
+    width: 380px;
+}
+
+.post-picture {
+    position: relative;
+}
+
+.post-picture img {
+    width: 380px;
+    height: 240px;
+}
+
+.post-date {
+    position: absolute;
+    left: -10px;
+    bottom: 10px;
+    width: 60px;
+    height: 70px;
+    padding-top: 9px;
+    color: #fff;
+    text-align: center;
+    background-color: #95e1d3;
+}
+
+.post-day {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 30px;
+}
+
+.post-month {
+    margin-top: 1px;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 18px;
+}
+
+.post-title {
+    margin-top: 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.post-text {
+    margin-top: 13px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.post-stats {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 19px;
+    margin-left: -1px;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 14px;
+}
+
+.post-views {
+    width: 40px;
+    margin-left: 6px;
+}
+
+.post-icon-comment {
+    margin-top: -1px;
+}
+
+.post-comments {
+    margin-left: 4px;
+}
