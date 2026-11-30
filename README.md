@@ -9,6 +9,10 @@
 - блок «Open map»;
 - футер із підпискою, списком блогів та галереєю Instagram.
 
+## Демо
+
+Сайт на GitHub Pages: https://vanyavolos200-stack.github.io/mogo/
+
 ## Структура проєкту
 
 - `index.html` — розмітка сторінки;
